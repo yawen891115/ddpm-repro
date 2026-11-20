@@ -1,0 +1,6 @@
+# Same model and diffusion as the paper, but 200k steps and bfloat16 autocast.
+# About a quarter of the paper's compute. Report its FID as "200k steps", not as the paper setting.
+expname: cifar10_200k
+dataset: cifar10
+total_steps: 200000
+amp: bf16

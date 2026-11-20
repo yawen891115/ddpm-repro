@@ -1,0 +1,10 @@
+torch>=2.1
+torchvision      # downloads CIFAR-10
+numpy
+scipy
+imageio
+pyyaml
+tqdm
+tensorboard
+pytorch-fid      # TensorFlow-compatible Inception weights for FID
+pytest
