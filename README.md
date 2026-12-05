@@ -5,6 +5,8 @@ image generation: linear noise schedule, a timestep-conditioned U-Net with atten
 EMA weights, ancestral sampling, resumable checkpoints and sampling shards, and FID evaluation with the
 TensorFlow-compatible Inception network from pytorch-fid.
 
+*Written in 2026 from the paper; the repository records no training run or benchmark numbers.*
+
 ## Quick start (CPU, nothing to download)
 
 ```bash
